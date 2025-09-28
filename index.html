@@ -1,148 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        /**div {
-            color:red;
-            font-size: 40px;
-        }**/
-     /** #boxid1{
-             color:orange;
-            font-size: 40px;
-      }  
-       #boxid2{
-             color:black;
-            font-size: 40px;
-      }
-       #boxid3{
-             color:gray;
-            font-size: 40px;
-      }
-      div p{
-             color:violet;
-            font-size: 40px;
-      }**/
-
-     /** .boxmodel{
-        background-color: aqua;
-        padding: 10px;
-        border: 20px solid black;
-        margin: 20px;
-      }
-      .img{
-        width: 300px;
-        height: 300px;
-        border-radius: 100%;
-      }**/
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
 </head>
 <body>
-    <!-- <h1>Heading</h1>
-    <h2>Heading 2</h2>
-    <h3>Heading 3</h3>
-    <h4>Heading 4</h4>
-    <h5>Heading 5</h5>
-    <h6>Heading 6</h6>
-    <p>this a paragraph tag the <br> <i><strong>quick brown fox</strong></i></p>
-    <span>span</span>
-    <hr>
-    <br> -->
-
-
-    <!-- <form>
-        <input type="email" name="email" class="" />
-        <input type="password" name="password" class="" />
-        <button>Login</button>
-    </form> -->
-
+  <input type="number" placeholder="first number" id="num1"/>
     
-        <!-- <div>
-            <p>This is the decendant tag value</p>
-        </div>
-         <div  id="boxid1">
-            Div 1
-         </div>
-          <div  id="boxid2">
-            Div 2
-         </div>
-          <div  id="boxid3">
-            Div 3
-         </div> -->
-
-    <!-- <main>
-        <div class="boxmodel">
-            <p>This is the content</p>
-        </div>
-
-         <div class="boxmodel">
-            <p>This is the content 2</p>
-        </div>
-        <img class="img" src="html.jpg" />
-
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/NIAkEJp8i_Y?si=wmMuk2CzJvvc8A7G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    </main> -->
-
-    <input type="number" placeholder="first number" id="num1"/>
-    <input type="number" placeholder="second number" id="num2"/>
-    <input type="email" placeholder="email" id="email"/>
     <button onclick="processor()">Process</button>
 
-    F = (°C × 9/5) + 32
+    <!-- F = (°C × 9/5) + 32 -->
     
 <script>
     function processor(){
-        let email=document.getElementById("email").value;
-        console.log(email);
-
         let num1=document.getElementById("num1").value;
-        let num2=document.getElementById("num2").value;
-        let result=parseFloat(num1)+parseFloat(num2);
+       
+        let result=(parseFloat(num1)*(9/5)+32);
         
-        //console.log(result);
+        console.log(result);
     }
-
-    // let firstname="James";
-   //  let lastname="Carter";
-
-   //  const address="Davao";
-
-   //  firstname="Kile";
-   //  lastname="Smith";
-    
-   //  address="Leyte";
-
-   //  console.log(firstname);
-   //  console.log(lastname);
-   //  console.log(address) 
-//let name="James";
-//let number=23.3;
-//let is_true=true;
-//let empFile=null;
-//let not_assinged;
-//let obj=[{"name":"James","lastname":"Carter"}]
-//let arr=["James","Carter","Davao"];
-        // 0 ,     1,      2
-//console.log(arr[3]);
-// +, -, /, *
-//let first_number="James";
-//let second_number=3;
-
-// <, >, <=, >=, !, != 
-
-// && -> generate the result true if the two statement is true, False otherwise
-// || -> generate the result true if the statement has true, false if all statement is false
-
-//if(first_number != second_number){
-  //  console.log("true");
-//}else{
-  //  console.log("False");
-//}
-
-
 </script>
-
 </body>
 </html>
